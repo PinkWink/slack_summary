@@ -1,0 +1,7 @@
+{
+    "slack_token": "xoxb-YOUR-BOT-TOKEN-HERE",
+    "workspace_domain": "your-workspace.slack.com",
+    "report_user_id": "UXXXXXXXXXX",
+    "report_dm_channel": "DXXXXXXXXXX",
+    "script_dir": "/home/your-user/slack-auto-reporter"
+}
